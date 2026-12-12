@@ -109,7 +109,6 @@ Two separate submissions are required for this report:
     - Phase 3 (Generating Initial Themes)
     - Phase 4 (Developing and Reviewing Themes)
     - Phase 5 (Refining, Defining and Naming Themes)
-    - Your coded transcripts
 
 
 ### Submission 1: The Qualitative Report
@@ -449,7 +448,7 @@ The reasons for this requirement are three-fold:
     
     In RTA, how you reach your themes matters as much as the themes themselves. Recording your decisions as you go gives you time to think about each one, and usually leads to a stronger analysis.
 
-[The template can be found here](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/EcwNeR1TcCpAi1inMtQgB3cBkucx3-cH3LO-Mk2fseBkOQ?e=LEfvVw){target="_blank"}
+[The template can be found here](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/IQBqAG8H6Av_QJKLCWbynshmATiH8H20vAQAIhZ5ZfHF-Js?e=8cqOS1){target="_blank"}
 
 **Answers to some questions**
 
@@ -465,7 +464,7 @@ Below, we have prepared some guidance for each section to help you.
 
 ## Phase 1: What is asked for?
 
-In the template, we ask for your familiarisation notes, when you read through each transcript. 
+In the template, we ask for your familiarisation notes, when you read through each transcript (word limit: 200 words).
 :::
 
 **Guidelines for Phase 1**
@@ -510,7 +509,7 @@ This familiarisation note captures initial impressions, points to specific langu
 
 ## Phase 2: What is asked for?
 
-In the template, we ask for you to provide a table with all of your codes in it. 
+In the template, we ask for evidence of your coding. You can add the file your coding is in (for example, a Word document with your codes as comments, or an Excel file of your codes). If you coded by hand, add photographs or screenshots instead, up to a maximum of three pages.
 :::
 
 
@@ -531,7 +530,7 @@ When coding, think about the following:
 
 ## Phase 3: What is asked for?
 
-In the template, we ask you to a) tell us about your initial themes and/or sub-themes, b) tell us the process of how you developed these, and c) tell us about the initial patterns you observed.
+In the template, we ask you to a) tell us about your initial themes and/or sub-themes, b) tell us the process of how you developed these, and c) tell us about the initial patterns you observed (word limit: 200 words).
 :::
 
 In this section, you start to group together your codes into themes. Some parts might come together nicely and others might feel more difficult to put into groups. This is part of the process and nothing to worry about! 
@@ -554,7 +553,7 @@ When forming your initial themes, think about the following:
 
 ## Phase 4: What is asked for?
 
-In the template, we ask for you to provide details of how your themes changed from the initial themes you identified in Phase 3.
+In the template, we ask for you to provide details of how your themes changed from the initial themes you identified in Phase 3 (word limit: 200 words).
 :::
 
 In this phase, you think about what your themes **mean**, and how they relate to each other. There is often some back-and-forth during this part of the process, and students often end up going back to Phase 3 (or even 2). 
@@ -605,7 +604,7 @@ This is a short example of how a researcher might change themes from Phase 3 to 
 
 ## Phase 5: What is asked for?
 
-In the template, we ask you to a) tell us how you came up with your theme names and b) provide a definition for your theme/s. 
+In the template, we ask you to a) tell us how you came up with your theme names and b) provide a definition for your theme/s (word limit: 200 words).
 :::
 
 In this phase, you aim to clearly articulate what each theme is about, define its boundaries, and give it a meaningful name that captures its central organising concept.
@@ -619,14 +618,3 @@ In this phase, you aim to clearly articulate what each theme is about, define it
 - Refine the theme name so it captures the theme's main idea. Avoid one-word names, or names that only describe a topic.
 - Write a brief description of how each theme contributes to your overall analysis.
 - Ensure each theme connects back to your research question and supports the analytical narrative you are building.
-
-#### Coded transcripts
-
-Here, we ask that you provide all of your transcripts that have been coded (we advise two or three, with a max of four if doing the couples dataset). If you have coded the transcripts multiple times, please only include one set of transcripts. 
-
-::: {.callout-important}
-
-## Coded transcripts: What is asked for?
-
-In the template, we ask for you to provide all of your coded transcripts. These should either be commented in Word or scans of physical copies.
-:::

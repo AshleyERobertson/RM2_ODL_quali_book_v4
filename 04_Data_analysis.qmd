@@ -73,7 +73,7 @@ If you want to explore this in more detail, Braun & Clarke talk about the differ
 
 ### How to actually do the coding (logistically)?
 
-There are many different ways to approach this. Below are two examples of how you might approach it: hand-coding and using comments on Word.
+There are many different ways to approach this. You can code by hand, in Word by adding comments or in Excel. Below are examples of the first two. You will submit evidence of your coding in Submission 2 of your qualitative report: either the file your coding is in or, if you coded by hand, photographs or screenshots of up to three pages. Please don’t use NVivo or other coding software for this report.
 
 Option 1: Hand-coding
 ```{r img-handcoded, echo=FALSE, fig.cap="Example of a hand-coded transcript"}

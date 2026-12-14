@@ -66,8 +66,8 @@ If you would like to discuss your RQ, you can also attend Ashley's and Wil's off
 
 Once you have developed your research question, you should choose the interviews you are going to analyse for the report. Some of the datasets are really big and involve multiple components (see the qualitative report video for further guidance on the datasets).
 
-  * **You should use a maximum of 2–3 interviews (or focus groups) for your analysis**
-  * If you are working with the couples dataset, you can do 4 interviews if you want to do two couples
+  * **You should use 2–3 interviews (or focus groups) for your analysis**
+  * If you are working with the couples dataset, you can do one couple (two interviews) or two couples (four interviews)
   * If you are working with the couples dataset, do not use the collage interviews
   * If you are working with the LGBT dataset, only use interview data for your report
   * If you are working with the PMS dataset, only use patients' interviews (the expert interviews do not lend themselves to the type of qualitative analysis we ask you to do)
@@ -83,7 +83,7 @@ This guide is intended to help you in the write up of your qualitative project r
   * Chapter 13 in [Braun & Clarke (2013)](https://go.exlibris.link/5g3nFfGx){target="_blank"} is excellent support for writing up qualitative research
   * [Braun & Clarke (2021) book](https://go.exlibris.link/Z9qxllzH){target="_blank"}
   * All the resources available in this book (particularly [Chapter 4: Data analysis](04_Data_analysis.qmd) and [Chapter 7: Academic writing](07_Academic_writing.qmd))
-  * **Reading list:** [Published articles that use a Thematic Analysis](https://rl.talis.com/3/glasgow/lists/30BEDB96-5F9D-9F9E-630A-205B91FA34AB.html?lang=en-GB#B226C8C1-1926-8328-A8A3-06DC389D9809){target="_blank"}
+  * **Reading list:** the “Published articles that use a Thematic Analysis” section of the RM2 reading list (linked on Moodle)
   * [A helpful resource for APA formatting is OWL Purdue](https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/general_format.html)
   
 Use the assessment criteria (in the Assessment Information on Moodle) as a checklist before you submit the report, to ensure you have addressed all points. If you have questions, post on Teams and/or visit our office hours.  All the best in writing your report.
@@ -420,7 +420,7 @@ Citations in the main body of the text and references in the reference list are 
 The appendices can often hold a lot of information. In the qualitative report we ask you to include the following in the appendices of the report: 
 
   * **Required**: A list of the interviews you have chosen and a link to the original dataset (do not include the transcripts themselves) 
-  * **Required**: A reflexivity diary that you have developed over the course of completing your analysis.
+  * **Required**: [A reflexivity diary](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/IQATGBmOnXSiSocrxwx1uePzAT6-uMFKdhHgVx_ohWz6-CA?e=i8hnKm){target="_blank"} that you have developed over the course of completing your analysis. Please use the template linked here to complete your diary.
   * **Only if available**: You might have a list of the interview questions (if easily obtained from your transcripts or study documentation on UK Data Service) 
   * There may be other appendices you choose to include. If in doubt, please ask and we will do our best to help. 
 

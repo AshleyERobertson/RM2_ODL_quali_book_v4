@@ -41,7 +41,7 @@ This paragraph makes criticisms that the study cannot address – issues with sa
 
 Instead, to create a stronger rationale, it would be better to focus your critical evaluation on aspects which your study actually builds on:
 
-*While evidence on the behavioural predictors of zombie apocalypse confidence is robust, the majority of research (see Anderson, 2014) has focused on the exposure time to media and survival skills training. Hence, we lack understanding of how participants perceive their confidence beyond simulation experiences.*
+*While evidence on the behavioural predictors of zombie apocalypse confidence is robust, the majority of research (see Anderson, 2004) has focused on the exposure time to media and survival skills training. Hence, we lack understanding of how participants perceive their confidence beyond simulation experiences.*
 
 :::
 
@@ -415,6 +415,82 @@ One concern might be that we did not explicitly control for L2 proficiency in ou
 :::
 
 
+
+### Activity 4: Evaluating a discussion
+
+The extracts below come from the discussion section of the imaginary zombie apocalypse study from the [introduction examples](#eval_intro). For each extract, identify at least one aspect of evaluation that could be improved, using the points in this section.
+
+If you are working on your own, note your answers, or post them on the Teams channel.
+
+::: {.callout-note icon=false}
+
+## Extract 1
+
+In this study, our investigation into the realm of confidence in preparing for the zombie apocalypse has revealed nuanced insights into individuals' perceptions of their readiness for this so-far-unrealised scenario. Theme 1 was perceived media influence of feelings of preparedness. Here, we found that participants were more likely to feel prepared for the apocalypse when they watched zombie TV shows, which is in line with Lincoln and Reedus (2014). In Theme 2, we found that confidence was improved through perceived cooperation. This does not align with the most recent evidence, namely Morgan et al. (2023). These findings contribute to our understanding of how individuals navigate the complex interplay between personal beliefs, social interactions, and cultural representations when assessing their preparedness for extreme and unlikely events.
+
+:::
+
+::: {.callout-note icon=false}
+
+## Extract 2
+
+There were a number of limitations in this study. Firstly, it is important to note that we were unable to generalise as there were only four participants in the study. Secondly, we are currently unable to tell whether confidence in zombie apocalypse survival translates to real-world skills. Finally, a limitation is that the questions did not consider how postgraduates might reduce their vulnerability to zombie attacks.
+
+:::
+
+::: {.callout-note icon=false}
+
+## Extract 3
+
+This study offers insights into broader psychological phenomena and practical interventions. Governments around the world should take these findings and incorporate them into their disaster relief programs. This will enable policymakers and educators to further enhance individuals' capacity to critically evaluate their preparedness, bridging the gap between perceived and actual abilities. Moreover, this research illuminates the ways in which fictional contexts can impact real-world perceptions, shedding light on cognitive biases and media's potential to shape individuals' self-assessment (Masterson, 2020). As the world faces increasingly diverse and unpredictable challenges, understanding how individuals approach threats from the zombie apocalypse helps foster a holistic approach to readiness in an ever-changing landscape.
+
+:::
+
+::: {.callout-caution icon=false collapse="true"}
+
+## Show me one possible answer
+
+This is one possible answer – you may have noticed other things too.
+
+**Extract 1 (findings)**
+
+  * The author says whether the findings agree or disagree with previous studies, but does not go any further. The reader is not told why this matters or why it might be the case.
+  * The first sentence promises "nuanced insights", but the nuance is never explained. The last sentence says the findings add to our understanding without saying what they add.
+  * "More likely to feel prepared" sounds like a claim about how often something happened, which a qualitative study is not designed to show.
+  * The writing is wordy and not very clear.
+
+A stronger version might look like this:
+
+*In line with Lincoln and Reedus (2014), participants reported that watching zombie TV shows helped them feel better prepared for the apocalypse. Interestingly, our participants identified that engaging with media meant that they gained advantages that would be useful practically (e.g. where to hide, how to source food), whereas participants in Lincoln and Reedus's (2014) study reported that it demonstrated the importance of working alongside others to survive. One possible reason for this is that our participants did not have pre-existing relationships, whereas those in Lincoln and Reedus's (2014) study were part of the same zombie apocalypse preparedness group. As demonstrated by Stone et al. (2021), increased contact with others who share your views and beliefs can make you more likely to find group support valuable. This is supported by previous research which suggests that people who interact with others who contribute to a shared goal are more likely to benefit from peer support than those who do not (Harrelson et al., 2019).*
+
+This version goes into more depth. It compares the findings with a previous study, discusses how they are similar and different, and suggests why the difference might have occurred, using evidence and theory.
+
+**Extract 2 (limitations)**
+
+  * Three limitations are each covered in one sentence, so none of them is explored in any depth.
+  * Generalisability is a criterion for quantitative research. Transferability would be more relevant.
+  * There are no links to the evidence base.
+
+A stronger version might look like this:
+
+*A key limitation of this study was that we were unable to determine how postgraduate students, specifically, might be able to reduce their vulnerability to zombie attacks. Williams (2021) proposed that this group were most at risk as a) zombies prefer the brains of those who have graduated, and b) they also gravitate towards those who are currently in Higher Education. When you combine this with Anderson (2004), who found that apocalyptic self-efficacy is reduced with age, postgraduate students are a particularly vulnerable group. In our study, questions were not targeted specifically at the postgraduate experience. One way to address this would be to include questions that ask specifically about postgraduate students, to better understand their experiences, beliefs and values. Previous research has used similar questions when exploring postgraduates' beliefs about the Loch Ness monster (Inverness, 2020), and so these could be adapted for the current topic.*
+
+This version covers only one limitation, but goes beyond description. It uses the literature to explain why the limitation matters and suggests how future research could address it.
+
+**Extract 3 (implications)**
+
+  * The implications go much too far. A small qualitative study cannot tell governments what to put in their disaster relief programmes.
+  * The second sentence makes a big claim without saying which findings it is based on.
+  * Masterson (2020) is cited, but the reader is not told what Masterson found.
+  * The writing is wordy, and the last sentence is very general.
+
+A stronger version might look like this:
+
+*Our study suggests that media can have a positive influence by helping to support preparedness for a zombie apocalypse. This is consistent with previous research, with Jovovich (2022) reporting that the number of people signing up for survival skills training increases with the number of hours of zombie TV and films watched in a year. In our study, participants perceived a disparity between media and the realities of surviving the apocalypse. This has implications for those wishing to support preparedness for a zombie apocalypse, as improvements could be made by increasing understanding and awareness of the emotional context of survival. With the number of postgraduate students in the UK increasing steadily (from 100,000 in 2012 to 265,000 in 2022) (Miller & Bingbing, 2023), it is more important than ever that those who are at particular risk are confident in their abilities to survive a zombie apocalypse.*
+
+This version cites evidence to support the implication, explains why it matters, and makes a concrete suggestion that follows from the findings.
+
+:::
 
 ### Anything else?
 

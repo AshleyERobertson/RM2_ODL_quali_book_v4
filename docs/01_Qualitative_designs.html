@@ -209,6 +209,12 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Research skills sessions</span></span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendix_c_employability.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Employability</span></span></a>
+  </div>
+</li>
       </ul>
 </li>
     </ul>
@@ -619,7 +625,7 @@ Explain the answer
 </div>
 <div id="callout-13" class="callout-13-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><strong>Phenomenological (the person-centred counsellor).</strong> The focus is on the participants’ own experience: how homesickness feels and what it means to them. The researcher is not trying to explain what mighty cause homesickness or determine whether homesickness is ‘real’. Clue: ‘lived experience’.</p>
+<p><strong>Phenomenological (the person-centred counsellor).</strong> The focus is on the participants’ own experience: how homesickness feels and what it means to them. The researcher is not trying to explain what might cause homesickness or determine whether homesickness is ‘real’. Clue: ‘lived experience’.</p>
 </div>
 </div>
 </div>
@@ -1204,6 +1210,20 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       });
     }
   }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+          // target, if specified
+          link.setAttribute("target", "_blank");
+      }
+    }
 });
 </script><nav class="page-navigation"><div class="nav-page nav-page-previous">
       <a href="./index.html" class="pagination-link">

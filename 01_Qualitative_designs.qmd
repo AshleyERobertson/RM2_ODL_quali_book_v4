@@ -187,7 +187,7 @@ This research question aims to produce: `r mcq(c("Realist knowledge", answer = "
 ::: {.callout-caution icon=false collapse="true"}
 ## Explain the answer
 
-**Phenomenological (the person-centred counsellor).** The focus is on the participants' own experience: how homesickness feels and what it means to them. The researcher is not trying to explain what mighty cause homesickness or determine whether homesickness is 'real'. Clue: 'lived experience'.
+**Phenomenological (the person-centred counsellor).** The focus is on the participants' own experience: how homesickness feels and what it means to them. The researcher is not trying to explain what might cause homesickness or determine whether homesickness is 'real'. Clue: 'lived experience'.
 :::
 
 It is important to note that these wordings are to provide examples for you, but - in reality - they won't fall so neatly into these categories. Real research questions are often less tidy, and real research will often sit between these types. However, hopefully this exercise allows you to  see the differences between the knowledge that each approach aims to produce, and that this difference is mirrored in the way the RQs are phrased.

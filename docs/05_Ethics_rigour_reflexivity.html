@@ -224,6 +224,12 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Research skills sessions</span></span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendix_c_employability.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Employability</span></span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -288,7 +294,7 @@ ul.task-list li input[type="checkbox"] {
 <p>The three are connected: research that is carried out ethically is part of good-quality research, and reflexivity is one of the main ways qualitative researchers show the quality of their work.</p>
 <section id="ethics" class="level2" data-number="5.1">
 <h2 data-number="5.1" class="anchored" data-anchor-id="ethics"><span class="header-section-number">5.1</span> Ethics</h2>
-<p>This section will talk you through the ethical considerations you need to conduct qualitative research. As you remember from RM1, every time we conduct research with human participants, we have to think carefully about the potential impact of our research and we must adhere to the <a href="https://cms.bps.org.uk/sites/default/files/2022-06/BPS%20Code%20of%20Human%20Research%20Ethics%20(1).pdf" target="_blank">BPS Code of Human Research Ethics</a>. Some of the ethical issues are common to both quantitative and qualitative research (for example, informed consent and the right to withdraw), but due to the nature of qualitative data, there are certain aspects we need to be particularly mindful about.</p>
+<p>This section will talk you through the ethical considerations you need to conduct qualitative research. As you remember from RM1, every time we conduct research with human participants, we have to think carefully about the potential impact of our research and we must adhere to the <a href="https://www.bps.org.uk/node/1740" target="_blank">BPS Code of Human Research Ethics</a>. Some of the ethical issues are common to both quantitative and qualitative research (for example, informed consent and the right to withdraw), but due to the nature of qualitative data, there are certain aspects we need to be particularly mindful about.</p>
 <section id="general-ethical-considerations" class="level3" data-number="5.1.1">
 <h3 data-number="5.1.1" class="anchored" data-anchor-id="general-ethical-considerations"><span class="header-section-number">5.1.1</span> General ethical considerations</h3>
 <p>These are some of the things we <strong>MUST</strong> take into account when conducting research on human participants:</p>
@@ -450,7 +456,7 @@ Show where the principles appear
 <li>Once data has been shared, who is responsible for protecting the participants: the people who collected it, the archive, or the people who reuse it?</li>
 <li>Are some topics or groups of participants more sensitive to reuse than others? Why?</li>
 </ul>
-<p>You may find it helpful to look at what the <a href="https://cms.bps.org.uk/sites/default/files/2022-06/BPS%20Code%20of%20Human%20Research%20Ethics%20(1).pdf" target="_blank">BPS Code of Human Research Ethics</a> says about these questions, and at the information the UK Data Service provides about the dataset you are using.</p>
+<p>You may find it helpful to look at what the <a href="https://www.bps.org.uk/node/1740" target="_blank">BPS Code of Human Research Ethics</a> says about these questions, and at the information the UK Data Service provides about the dataset you are using.</p>
 </section>
 </section>
 <section id="ch5_rigour" class="level2" data-number="5.2">
@@ -1347,6 +1353,20 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       });
     }
   }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+          // target, if specified
+          link.setAttribute("target", "_blank");
+      }
+    }
 });
 </script>
 <nav class="page-navigation">

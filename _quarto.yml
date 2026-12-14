@@ -59,6 +59,7 @@ book:
   appendices:
     - appendix_a_showcase.qmd
     - appendix_b_research_skills.qmd
+    - appendix_c_employability.qmd
 bibliography: include/references.bib
 csl: include/apa.csl
 format:
@@ -82,6 +83,7 @@ format:
     code-line-numbers: true
     code-overflow: wrap
     code-copy: hover
+    link-external-newwindow: true
     highlight-style: a11y
     mainfont: ''
     monofont: ''

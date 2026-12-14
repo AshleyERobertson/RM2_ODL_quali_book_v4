@@ -10,7 +10,7 @@ The three are connected: research that is carried out ethically is part of good-
 
 ## Ethics
 
-This section will talk you through the ethical considerations you need to conduct qualitative research. As you remember from RM1, every time we conduct research with human participants, we have to think carefully about the potential impact of our research and we must adhere to the [BPS Code of Human Research Ethics](https://cms.bps.org.uk/sites/default/files/2022-06/BPS%20Code%20of%20Human%20Research%20Ethics%20(1).pdf){target="_blank"}. Some of the ethical issues are common to both quantitative and qualitative research (for example, informed consent and the right to withdraw), but due to the nature of qualitative data, there are certain aspects we need to be particularly mindful about.
+This section will talk you through the ethical considerations you need to conduct qualitative research. As you remember from RM1, every time we conduct research with human participants, we have to think carefully about the potential impact of our research and we must adhere to the [BPS Code of Human Research Ethics](https://www.bps.org.uk/node/1740){target="_blank"}. Some of the ethical issues are common to both quantitative and qualitative research (for example, informed consent and the right to withdraw), but due to the nature of qualitative data, there are certain aspects we need to be particularly mindful about.
 
 ### General ethical considerations
 
@@ -171,7 +171,7 @@ Think about the questions below. There are deliberately no answers here: these q
   * Once data has been shared, who is responsible for protecting the participants: the people who collected it, the archive, or the people who reuse it?
   * Are some topics or groups of participants more sensitive to reuse than others? Why?
 
-You may find it helpful to look at what the [BPS Code of Human Research Ethics](https://cms.bps.org.uk/sites/default/files/2022-06/BPS%20Code%20of%20Human%20Research%20Ethics%20(1).pdf){target="_blank"} says about these questions, and at the information the UK Data Service provides about the dataset you are using.
+You may find it helpful to look at what the [BPS Code of Human Research Ethics](https://www.bps.org.uk/node/1740){target="_blank"} says about these questions, and at the information the UK Data Service provides about the dataset you are using.
 
 ## Rigour {#ch5_rigour}
 

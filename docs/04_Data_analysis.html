@@ -209,6 +209,12 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Research skills sessions</span></span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendix_c_employability.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Employability</span></span></a>
+  </div>
+</li>
       </ul>
 </li>
     </ul>
@@ -358,7 +364,7 @@ Practical Steps
 <p>If you want to explore this in more detail, Braun &amp; Clarke talk about the differences between semantic and latent coding, and provide examples of descriptive and analytical coding, in <a href="https://go.exlibris.link/wq9gqMKY" target="_blank">Braun and Clarke (2013)</a> p207-210 and also p252-254.</p>
 </section></section><section id="how-to-actually-do-the-coding-logistically" class="level3" data-number="4.1.4"><h3 data-number="4.1.4" class="anchored" data-anchor-id="how-to-actually-do-the-coding-logistically">
 <span class="header-section-number">4.1.4</span> How to actually do the coding (logistically)?</h3>
-<p>There are many different ways to approach this. Below are two examples of how you might approach it: hand-coding and using comments on Word.</p>
+<p>There are many different ways to approach this. You can code by hand, in Word by adding comments or in Excel. Below are examples of the first two. You will submit evidence of your coding in Submission 2 of your qualitative report: either the file your coding is in or, if you coded by hand, photographs or screenshots of up to three pages. Please don’t use NVivo or other coding software for this report.</p>
 <p>Option 1: Hand-coding</p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
@@ -1200,6 +1206,20 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       });
     }
   }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+          // target, if specified
+          link.setAttribute("target", "_blank");
+      }
+    }
 });
 </script><nav class="page-navigation"><div class="nav-page nav-page-previous">
       <a href="./03_Data_collection.html" class="pagination-link">

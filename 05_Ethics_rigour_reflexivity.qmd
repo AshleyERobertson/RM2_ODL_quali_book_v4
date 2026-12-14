@@ -200,7 +200,7 @@ For practical ways to build quality into your analysis, such as reflexive journa
 
 ### Activity 1: Spot the quality strategies
 
-In Chapter 4 ([Developing themes](04_Data_analysis.qmd#developing-themes-phases-3-6)), the activity on the tattoos and piercings transcript has two reveals: 'Show one possible set of themes' and 'Show how these themes were reviewed'. Read both, including the part headed 'What these themes leave out'. Which of Yardley's four principles can you see? Try to find an example for at least two principles.
+In Chapter 4 ([Developing themes](04_Data_analysis.qmd#developing-themes-phases-3-6)), the activity on the tattoos and piercings transcript has two reveals: 'One possible set of themes' and 'Show how these themes were reviewed'. Read both, including the part headed 'What these themes leave out'. Which of Yardley's four principles can you see? Try to find an example for at least two principles.
 
 ::: {.callout-caution icon=false collapse="true"}
 ## Show one possible answer

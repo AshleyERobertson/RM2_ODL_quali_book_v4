@@ -258,6 +258,87 @@ This is an additional activity and only if you have time/want to explore a bit f
 
 After you've finished, you can look at [the points that Braun & Clarke identified](https://gla-my.sharepoint.com/:w:/g/personal/ashley_robertson_glasgow_ac_uk/IQDXnfPn2FVqTq4-bxWPdoMkAdInkV-wRlIWc7a3QOWrlYc?e=5D51jh){target="_blank"}. Did you identify any additional ones? Were there any you missed?
 
+#### Activity 3: Topic or theme?
+
+A common problem in thematic analysis is a 'theme' that is really a topic summary: a collection of everything participants said about one topic. This activity is about telling the two apart from the names alone.
+
+Researchers interviewed 14 adults who had started learning a musical instrument in the last two years. The research question was: *How do adults experience learning a musical instrument?* You do not have the data, so judge the names only.
+
+::: {.callout-note icon=false}
+## Candidate theme names
+
+A. Cost
+
+B. Giving up being good at things to become a beginner
+
+C. Experiences of the first lesson
+
+D. Earning the right to call yourself a musician
+
+E. Positive and negative aspects of learning
+
+F. Comparison as a constant companion
+:::
+
+  1. Decide whether each name is a **topic** or a **theme**. Why?
+  2. Choose one topic and rewrite it as a candidate theme. You do not have the data, so write something plausible that the analyst could then check against the data.
+
+If you are working on your own, note your answers, or post them on the Teams channel.
+
+::: {.callout-caution icon=false collapse="true"}
+## Show one possible answer
+
+**Topics:** A (Cost), C (Experiences of the first lesson) and E (Positive and negative aspects of learning). Each one names an area of the data, and you could write it before reading a single transcript. E is a structure for sorting data (good things and bad things), and C is close to an interview question.
+
+**Themes:** B, D and F. Each one says something about what learning an instrument means to these participants. B points to adults giving up feeling competent when they become beginners again; D, to the idea that being a 'musician' has to be earned; and F, to comparing themselves with others as something that never goes away. The analyst would still need to check each one against the data in Phase 4.
+
+**Rewriting a topic:** there are many possible versions. For example, A (Cost) could become 'Paying for lessons as a promise to keep going', if participants talked about the money they had spent as a reason not to give up. If the data does not support that idea, the candidate theme changes or goes.
+:::
+
+#### Activity 4: From codes to themes
+
+This activity practises Phase 3: sorting codes into candidate themes.
+
+Researchers interviewed 10 people who got their first dog in the last year. The research question was: *How do first-time dog owners experience their first year with a dog?*
+
+::: {.callout-note icon=false}
+## Codes
+
+  * Walks set the timetable
+  * Planning trips around the dog
+  * Saying no to evenings out
+  * Getting up earlier than ever
+  * Worrying what other dog walkers think
+  * Apologising for the dog's behaviour
+  * Comparing their dog to 'well-trained' dogs
+  * Feeling judged at puppy class
+  * Chatting to strangers on walks
+  * Knowing the neighbours' dogs' names, not the neighbours'
+  * Making friends at the park
+  * The cost of vet bills
+:::
+
+  1. Sort the codes into two or three candidate themes. Not every code has to fit.
+  2. Name each candidate theme. Make sure it is a theme rather than a topic (see Activity 3).
+
+If you are working on your own, note your answers, or post them on the Teams channel.
+
+::: {.callout-caution icon=false collapse="true"}
+## Show one possible answer
+
+This is one possible set of candidate themes. Yours may be different, and that is fine if you can explain what each theme is about.
+
+**Daily life on the dog's timetable.** Walks set the timetable; Planning trips around the dog; Saying no to evenings out; Getting up earlier than ever.
+
+**The dog's behaviour as a judgement on the owner.** Worrying what other dog walkers think; Apologising for the dog's behaviour; Comparing their dog to 'well-trained' dogs; Feeling judged at puppy class.
+
+**The dog as a way into the neighbourhood.** Chatting to strangers on walks; Knowing the neighbours' dogs' names, not the neighbours'; Making friends at the park.
+
+**Left out:** The cost of vet bills. It is one code on its own, so there is no pattern yet. If more participants talked about money, it might become part of a theme in Phase 4, or it might stay out of the analysis. Not every code needs to make it into your themes.
+
+Compare these names with topic names for the same groups, such as 'Routine', 'Other dog owners' and 'Socialising'. The topic names only say what the codes are about. The theme names say what the analyst thinks is going on. Because you only have the codes, these are candidate themes: in Phase 4, the analyst would check them against the coded extracts and the whole dataset.
+:::
+
 ## Developing a narrative
 
 When doing your thematic analysis, it is important to develop a narrative and go beyond paraphrasing/summarising your data.
